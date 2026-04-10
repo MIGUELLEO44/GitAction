@@ -7,5 +7,7 @@ jobs:
    runs-on: ubuntu-latest
 
    steps:
-     - name: Mostrar mensagem
+      name: Mostrar mensagem
        run: echo "Olá turma, o Github Actions funcionou!"
+
+       
